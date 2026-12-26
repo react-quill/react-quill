@@ -486,7 +486,7 @@ Also note that passing a Quill Delta here, and then an HTML string, or vice-vers
 
 `formats`
 : An array of formats to be enabled during editing. All implemented formats are enabled by default. See [Formats](http://quilljs.com/docs/formats/) for a list.
-Custom formats should not be included in the array as of version 1.0.0. Instead they should be created through [Parchment](https://github.com/quilljs/parchment) and registered with the module's [Quill export](#exports).
+Register [custom formats](#custom-formats) with the module's [Quill export](#exports). If you pass a `formats` array, include each custom blot's `blotName` alongside the built-in formats you want to enable. For example, use `formats={['bold', 'highlight']}` to allow bold text and a registered `highlight` blot.
 
 `style`
 : An object with custom CSS rules to apply on the editor's container. Rules should be in React's "camelCased" naming style.
